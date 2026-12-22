@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185">
+  <rect width="1200" height="185" rx="16" fill="#0d0221" stroke="#00f5ff" stroke-width="1.8" stroke-opacity="0.65"/>
+  <text x="40" y="42" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="800" letter-spacing="3" fill="#ffe600">✦ INVENTORY — WEAPONS &amp; SKILLS ✦</text>
+
+  <!-- Pills Row 1 -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="40" y="68" width="170" height="40" rx="10" fill="#1a0b38" stroke="#00f5ff"/><text x="125" y="93" fill="#00f5ff">TypeScript</text>
+    <rect x="226" y="68" width="170" height="40" rx="10" fill="#1a0b38" stroke="#ff007f"/><text x="311" y="93" fill="#ff007f">React</text>
+    <rect x="412" y="68" width="170" height="40" rx="10" fill="#1a0b38" stroke="#ffe600"/><text x="497" y="93" fill="#ffe600">Next.js</text>
+    <rect x="598" y="68" width="170" height="40" rx="10" fill="#1a0b38" stroke="#00ff9c"/><text x="683" y="93" fill="#00ff9c">Tailwind CSS</text>
+    <rect x="784" y="68" width="170" height="40" rx="10" fill="#1a0b38" stroke="#00f5ff"/><text x="869" y="93" fill="#00f5ff">JavaScript</text>
+    <rect x="970" y="68" width="190" height="40" rx="10" fill="#1a0b38" stroke="#ff007f"/><text x="1065" y="93" fill="#ff007f">HTML / CSS</text>
+  </g>
+
+  <!-- Pills Row 2 -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="40" y="122" width="170" height="40" rx="10" fill="#1a0b38" stroke="#ffe600"/><text x="125" y="147" fill="#ffe600">Python</text>
+    <rect x="226" y="122" width="170" height="40" rx="10" fill="#1a0b38" stroke="#00ff9c"/><text x="311" y="147" fill="#00ff9c">Node.js</text>
+    <rect x="412" y="122" width="170" height="40" rx="10" fill="#1a0b38" stroke="#00f5ff"/><text x="497" y="147" fill="#00f5ff">Git / GitHub</text>
+    <rect x="598" y="122" width="170" height="40" rx="10" fill="#1a0b38" stroke="#ff007f"/><text x="683" y="147" fill="#ff007f">Docker</text>
+    <rect x="784" y="122" width="170" height="40" rx="10" fill="#1a0b38" stroke="#ffe600"/><text x="869" y="147" fill="#ffe600">Linux</text>
+    <rect x="970" y="122" width="190" height="40" rx="10" fill="#1a0b38" stroke="#00ff9c"/><text x="1065" y="147" fill="#00ff9c">AI &amp; Automation</text>
+  </g>
+</svg>
