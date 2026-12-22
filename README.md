@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/arcade/banner.svg" alt="Player 1: Gia Khanh — Retro Arcade Banner" width="100%" />
+  <img src="banner.svg" alt="Player 1: Gia Khanh — Retro Arcade Banner" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/dhgiakhanh811-lang"><img src="assets/arcade/profile.svg" alt="PLAYER_STATS.EXE · @dhgiakhanh811-lang" width="100%" /></a>
+  <a href="https://github.com/dhgiakhanh811-lang"><img src="profile.svg" alt="PLAYER_STATS.EXE · @dhgiakhanh811-lang" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/arcade/skills.svg" alt="Inventory — Weapons & Skills" width="100%" />
+  <img src="skills.svg" alt="Inventory — Weapons & Skills" width="100%" />
 </p>
 
 <p align="center">
